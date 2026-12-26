@@ -110,6 +110,7 @@ AI-native tooling built by someone who spends way too much time inside the tool.
 | 🎬 **[trakt-mcp](https://github.com/samber/trakt-mcp)**                           | Remote MCP server for Trakt movie tracker                                  |
 | 👥 **[google-contacts-mcp](https://github.com/samber/google-contacts-mcp)**       | Remote MCP server for Google Contacts                                      |
 | 📹 **[google-meet-mcp](https://github.com/samber/google-meet-mcp)**               | Remote MCP server for Google Meet                                      |
+| 🔍 **[google-search-console-mcp](https://github.com/samber/google-search-console-mcp)**               | Remote MCP server for Google Search Console            |
 | 🤖 **[go-playground-mcp](https://github.com/samber/go-playground-mcp)**           | MCP server for Go Playground, run and share Go code from your AI assistant |
 | 🛡️ **[the-great-gpt-firewall](https://github.com/samber/the-great-gpt-firewall)** | Curated list of sites blocking AI crawlers via `robots.txt`                |
 | 🧠 **[awesome-ai-native](https://github.com/samber/awesome-ai-native)**           | Curated list of AI-native tools where the LLM is the product itself        |
